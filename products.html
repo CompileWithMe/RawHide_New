@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products - RawHide International</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* CATEGORY MENU */
+.product-categories{
+display:flex;
+justify-content:center;
+gap:20px;
+margin:30px 0;
+flex-wrap:wrap;
+}
+
+.product-categories button{
+background:#111;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+font-weight:500;
+}
+
+.product-categories button:hover{
+background:#c59d5f;
+}
+
+/* CATEGORY SECTION */
+.product-category{
+margin-top:40px;
+display:none;
+}
+
+.product-category h3{
+text-align:center;
+margin-bottom:25px;
+font-size:28px;
+}
+
+/* PRODUCT GRID */
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+padding:20px 0;
+}
+
+/* PRODUCT CARD */
+.product-card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.product-card:hover{
+transform:translateY(-6px);
+box-shadow:0 12px 25px rgba(0,0,0,0.2);
+}
+
+.product-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+/* PRODUCT INFO */
+.product-info{
+padding:15px;
+text-align:center;
+}
+
+.product-info h4{
+margin-bottom:8px;
+font-size:18px;
+}
+
+.product-info p{
+font-size:14px;
+color:#555;
+margin-bottom:12px;
+}
+
+/* INQUIRY BUTTON */
+.inquiry-btn{
+display:inline-block;
+background:#c59d5f;
+color:white;
+padding:8px 18px;
+border-radius:5px;
+text-decoration:none;
+font-size:14px;
+transition:0.3s;
+}
+
+.inquiry-btn:hover{
+background:#111;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+<h2 class="logo">RawHide International</h2>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="#">Export & Quality</a></li>
+<li><a href="#">Gallery</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="products-page">
+
+<div class="products-container">
+
+<h2 style="text-align:center;">Our Premium Leather Products</h2>
+
+<div class="product-categories">
+<button onclick="showCategory('bags')">Bags</button>
+<button onclick="showCategory('wallets')">Wallets</button>
+<button onclick="showCategory('belts')">Belts</button>
+<button onclick="showCategory('gloves')">Gloves</button>
+<button onclick="showCategory('hats')">Hats</button>
+</div>
+
+<!-- BAGS -->
+
+<div class="product-category category" id="bags">
+<h3>Leather Bags</h3>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="images/bag.jpeg">
+<div class="product-info">
+<h4>Premium Leather Bag</h4>
+<p>Handcrafted genuine leather bag.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/bag2.jpeg">
+<div class="product-info">
+<h4>Leather Travel Bag</h4>
+<p>Spacious leather bag for travel.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/baga.jpg">
+<div class="product-info">
+<h4>Office Leather Bag</h4>
+<p>Professional bag for office use.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- WALLETS -->
+
+<div class="product-category category" id="wallets">
+<h3>Leather Wallets</h3>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="images/wallet.jpeg">
+<div class="product-info">
+<h4>Classic Leather Wallet</h4>
+<p>Elegant durable leather wallet.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/wallet.jpeg">
+<div class="product-info">
+<h4>Premium Wallet</h4>
+<p>Minimal stylish leather wallet.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- BELTS -->
+
+<div class="product-category category" id="belts">
+<h3>Leather Belts</h3>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="images/belt.jpeg">
+<div class="product-info">
+<h4>Classic Leather Belt</h4>
+<p>Stylish premium leather belt.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/belt1.jpeg">
+<div class="product-info">
+<h4>Formal Leather Belt</h4>
+<p>Perfect belt for formal wear.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+<div class="product-card">
+<img src="images/belt2.jpeg">
+<div class="product-info">
+<h4>Classic Leather Belt</h4>
+<p>Stylish premium leather belt.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/belt3.jpeg">
+<div class="product-info">
+<h4>Formal Leather Belt</h4>
+<p>Perfect belt for formal wear.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div><div class="product-card">
+<img src="images/belt4.jpeg">
+<div class="product-info">
+<h4>Classic Leather Belt</h4>
+<p>Stylish premium leather belt.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/belt5.jpeg">
+<div class="product-info">
+<h4>Formal Leather Belt</h4>
+<p>Perfect belt for formal wear.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+<div class="product-card">
+<img src="images/belt6.jpeg">
+<div class="product-info">
+<h4>Classic Leather Belt</h4>
+<p>Stylish premium leather belt.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/belt7.jpeg">
+<div class="product-info">
+<h4>Formal Leather Belt</h4>
+<p>Perfect belt for formal wear.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- GLOVES -->
+
+<div class="product-category category" id="gloves">
+<h3>Leather Gloves</h3>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="images/glove1.jpeg">
+<div class="product-info">
+<h4>Premium Leather Gloves</h4>
+<p>Soft comfortable gloves.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/glove2.jpeg">
+<div class="product-info">
+<h4>Winter Leather Gloves</h4>
+<p>Warm leather gloves for winter.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/glove3.jpeg">
+<div class="product-info">
+<h4>Premium Leather Gloves</h4>
+<p>Soft comfortable gloves.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/glove4.jpeg">
+<div class="product-info">
+<h4>Winter Leather Gloves</h4>
+<p>Warm leather gloves for winter.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+<div class="product-card">
+<img src="images/glove5.jpeg">
+<div class="product-info">
+<h4>Premium Leather Gloves</h4>
+<p>Soft comfortable gloves.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/glove6.jpeg">
+<div class="product-info">
+<h4>Winter Leather Gloves</h4>
+<p>Warm leather gloves for winter.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+<div class="product-card">
+<img src="images/glove7.jpeg">
+<div class="product-info">
+<h4>Premium Leather Gloves</h4>
+<p>Soft comfortable gloves.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/glove8.jpeg">
+<div class="product-info">
+<h4>Winter Leather Gloves</h4>
+<p>Warm leather gloves for winter.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+<div class="product-card">
+<img src="images/glove9.jpeg">
+<div class="product-info">
+<h4>Premium Leather Gloves</h4>
+<p>Soft comfortable gloves.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/glove10.jpeg">
+<div class="product-info">
+<h4>Winter Leather Gloves</h4>
+<p>Warm leather gloves for winter.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- HATS -->
+
+<div class="product-category category" id="hats">
+<h3>Leather Hats</h3>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="images/hat.jpeg">
+<div class="product-info">
+<h4>Classic Leather Hat</h4>
+<p>Handcrafted stylish hat.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+<div class="product-card">
+<img src="images/hat2.jpeg">
+<div class="product-info">
+<h4>Premium Hat</h4>
+<p>Luxury leather hat design.</p>
+<a class="inquiry-btn" href="https://wa.me/91YOURNUMBER">Send Inquiry</a>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 RawHide International | All Rights Reserved</p>
+</footer>
+
+<script>
+
+function showCategory(categoryId){
+
+let categories=document.querySelectorAll(".category");
+
+categories.forEach(function(cat){
+cat.style.display="none";
+});
+
+document.getElementById(categoryId).style.display="block";
+
+}
+
+window.onload=function(){
+showCategory("bags");
+}
+
+</script>
+
+</body>
+</html>
